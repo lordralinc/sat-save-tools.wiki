@@ -2,8 +2,8 @@
 1. **Core**
    - [Save file overview](SaveFileOverview)
 2. **Formats**
-   - [Box](formats/Box)
-   - [FluidBox](formats/FluidBox)
-   - [InventoryItem](formats/InventoryItem)
+   - [Box](/formats/Box)
+   - [FluidBox](/formats/FluidBox)
+   - [InventoryItem](/formats/InventoryItem)
 3. **Game Structures**
-   - [PlayerState](structures/PlayerState)
+   - [PlayerState](/structures/PlayerState)
